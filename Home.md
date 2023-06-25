@@ -4,5 +4,5 @@
 ***
 
 
-* 网站地址1：https://www.wazz.cc
-* 网站地址2：https://www.cloudcp.cc
+* 网站地址1：https://kuaiyun.ink
+
